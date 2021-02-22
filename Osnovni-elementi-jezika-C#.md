@@ -54,7 +54,7 @@ Ko pišemo program v C#, uporabljamo naslednje elemente:
 * in še mnogi drugi
 
 **ločila**:
-npr. [ ]   ( )   { }    ,   ;  
+npr.` [ ]`   `( ) `  `{ }`    `,`   `;` 
 
 
 **komentarji**
